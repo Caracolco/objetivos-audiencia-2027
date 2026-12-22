@@ -1,0 +1,60 @@
+name: Actualizar tablero
+
+on:
+  push:
+    branches: [main]
+    paths: ["Control_Audiencias_2027.xlsx", "actualizar.py", "avisar.py", "plantilla.html", ".github/workflows/actualizar.yml"]
+  schedule:
+    - cron: "17 13 10 * *" # día 10 de cada mes, 8:17 a. m. en Colombia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: tablero
+
+jobs:
+  tablero:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install openpyxl==3.1.5
+      - name: Generar tablero
+        run: python actualizar.py
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html README.md alertas.json
+          git diff --cached --quiet || { git commit -m "Actualizar tablero"; git pull --rebase origin main; git push; }
+      - name: Enviar alertas
+        if: github.event_name != 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AVISAR_A: ${{ vars.AVISAR_A }}
+        run: python avisar.py
+      - name: Recordar datos faltantes
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AVISAR_A: ${{ vars.AVISAR_A }}
+        run: python avisar.py --recordatorio
+      # Página web: solo si se crea la variable PUBLICAR_WEB = si (ver README)
+      - name: Preparar página web
+        if: vars.PUBLICAR_WEB == 'si'
+        run: mkdir _web && cp index.html _web/
+      - uses: actions/upload-pages-artifact@v3
+        if: vars.PUBLICAR_WEB == 'si'
+        with:
+          path: _web
+      - uses: actions/deploy-pages@v4
+        if: vars.PUBLICAR_WEB == 'si'

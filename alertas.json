@@ -1,0 +1,1951 @@
+{
+ "corte": null,
+ "alertas": [],
+ "faltantes": [],
+ "faltantes_por_mes": {
+  "0": [
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Impresiones en redes"
+   }
+  ],
+  "1": [
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Impresiones en redes"
+   }
+  ],
+  "2": [
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Impresiones en redes"
+   }
+  ],
+  "3": [
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Impresiones en redes"
+   }
+  ],
+  "4": [
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Impresiones en redes"
+   }
+  ],
+  "5": [
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Impresiones en redes"
+   }
+  ],
+  "6": [
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Impresiones en redes"
+   }
+  ],
+  "7": [
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Impresiones en redes"
+   }
+  ],
+  "8": [
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Impresiones en redes"
+   }
+  ],
+  "9": [
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Impresiones en redes"
+   }
+  ],
+  "10": [
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Impresiones en redes"
+   }
+  ],
+  "11": [
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Radioacktiva",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Tropicana",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "Bésame",
+    "kpi": "Impresiones en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Navegadores únicos"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Páginas vistas"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en sitio y app"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video YouTube"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Video en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Horas de escucha (TLH)"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Descargas de audio"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Registros"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Seguidores en redes"
+   },
+   {
+    "emisora": "LOS40CO",
+    "kpi": "Impresiones en redes"
+   }
+  ]
+ }
+}

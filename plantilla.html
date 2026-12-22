@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Objetivos de audiencia 2027</title>
+<style>
+:root{color-scheme:light;--bg:#f3f5f8;--sup:#fff;--tinta:#1b2a41;--tinta2:#4d5b70;--linea:#dbe1e9;--sel:#e6effb;--azul:#1f6fd1;--gris:#8a94a3;
+--ok:#14532d;--okb:#d9f0e1;--ri:#6b4100;--rib:#fdebc2;--cr:#8a1512;--crb:#f9d4d2;--sd:#4d5b70;--sdb:#e9edf2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tinta);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;accent-color:var(--azul)}
+::selection{background:#bcd6f6}
+:focus-visible{outline:2px solid var(--azul);outline-offset:2px}
+.pag{max-width:1560px;margin:auto;padding:24px 28px 56px}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between;margin-bottom:20px}
+h1{font-size:26px;line-height:1.2;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h2{font-size:18px;line-height:1.3;margin:0}
+p{margin:0}.sub{color:var(--tinta2)}
+a{color:#17579f;text-underline-offset:3px}
+.btn{display:inline-block;background:var(--tinta);color:#fff;text-decoration:none;font-weight:600;padding:9px 16px;border-radius:8px}
+.btn:hover{background:#2b4063}
+.filtros{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin-bottom:16px}
+.campo{display:grid;gap:4px}.campo>span,legend{font-size:13px;color:var(--tinta2);padding:0}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.seg{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+button,select{font:inherit;color:inherit;height:38px;border:1px solid #b9c3d0;background:var(--sup);border-radius:8px;padding:0 13px;cursor:pointer}
+button:hover,select:hover{border-color:var(--tinta)}
+button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:#fff;font-weight:600}
+.cuerpo{display:grid;grid-template-columns:minmax(0,1fr) 460px;gap:20px;align-items:start}
+.panel{background:var(--sup);border:1px solid var(--linea);border-radius:12px}
+.tabla{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{font-size:13px;font-weight:600;color:var(--tinta2);text-align:right;padding:10px 12px;border-bottom:1px solid var(--linea);white-space:nowrap}
+td{text-align:right;padding:0 12px;height:40px;border-bottom:1px solid #edf0f4;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+.grupo th{text-align:left;font-size:15px;color:var(--tinta);background:#f8fafc;padding-top:14px}
+#filas tr.f{cursor:pointer}#filas tr.f:hover{background:#f5f8fc}#filas tr.sel,#filas tr.sel:hover{background:var(--sel)}
+.lk{height:auto;border:0;background:none;padding:6px 0;text-align:left;font-weight:600;border-radius:4px}
+.lk:hover{text-decoration:underline;text-underline-offset:3px}
+.e{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:2px 9px;border-radius:99px;white-space:nowrap}
+.e svg{width:12px;height:12px;flex:none}
+.ok{background:var(--okb);color:var(--ok)}.ri{background:var(--rib);color:var(--ri)}.cr{background:var(--crb);color:var(--cr)}.sd{background:var(--sdb);color:var(--sd)}
+.vacio{padding:32px 20px;text-align:center;color:var(--tinta2)}
+.alertas{margin-bottom:20px}.alertas>div{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;align-items:baseline;padding:14px 18px}
+.alertas ul{list-style:none;margin:0;padding:0 8px 8px;max-height:236px;overflow:auto}
+.alertas li button{display:grid;grid-template-columns:104px minmax(180px,1.2fr) minmax(200px,1fr) minmax(0,1.2fr);gap:12px;align-items:center;width:100%;height:auto;min-height:38px;border:0;background:none;text-align:left;padding:6px 10px;border-radius:6px}
+.alertas li button:hover{background:#f5f8fc}
+.alertas li .e{justify-self:start}.alertas details{border-top:1px solid var(--linea);padding:10px 18px 12px;color:var(--tinta2)}summary{cursor:pointer}
+#det{position:sticky;top:16px;padding:18px 18px 8px}
+.cifras{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:10px 16px;margin:14px 0 16px}
+.cifras dt{font-size:13px;color:var(--tinta2)}.cifras dd{margin:0;font-weight:600;font-size:17px;font-variant-numeric:tabular-nums}
+.ley{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--tinta2);margin-bottom:4px}
+.ley span{display:inline-flex;align-items:center;gap:6px}
+#graf{position:relative}#graf svg{display:block;width:100%;height:auto}
+#tip{position:absolute;pointer-events:none;background:var(--tinta);color:#fff;font-size:13px;padding:8px 10px;border-radius:8px;white-space:nowrap;font-variant-numeric:tabular-nums}
+#det table{font-size:13px;margin-top:8px}#det td{height:28px;padding:0 6px}#det th{padding:6px}
+.nota{font-size:13px;color:var(--tinta2);margin:12px 0 10px;max-width:75ch}
+[hidden]{display:none!important}
+@media(max-width:1280px){.cuerpo{grid-template-columns:minmax(0,1fr)}#det{position:static}}
+@media(max-width:700px){.pag{padding:18px 14px 40px}button,select{height:44px}.campo,.campo select{width:100%}
+.alertas li button{grid-template-columns:1fr;gap:3px;padding:10px;border-bottom:1px solid #edf0f4;border-radius:0}.alertas li .e{justify-self:start}
+.o{display:none}td,th{padding-left:8px;padding-right:8px}td:first-child{white-space:normal}.lk{line-height:1.25}}
+@media print{.filtros,.btn{display:none}.cuerpo{display:block}body{background:#fff}#det{display:none}}
+</style>
+</head>
+<body>
+<div class="pag">
+<header>
+  <div><h1>Objetivos de audiencia 2027</h1><p class="sub" id="corte"></p></div>
+  <a class="btn" id="cargar" hidden>Cargar datos reales</a>
+</header>
+<section class="panel alertas" aria-labelledby="ta"><div><h2 id="ta"></h2><p class="sub" id="ts"></p></div><ul id="la"></ul><details id="df" hidden><summary></summary><p></p></details></section>
+<div class="filtros">
+  <fieldset><legend>Emisora</legend><div class="seg" id="fe"></div></fieldset>
+  <label class="campo"><span>KPI</span><select id="fk"></select></label>
+  <label class="campo"><span>Periodo</span><select id="fp"></select></label>
+  <label class="campo"><span>Estado</span><select id="fs"></select></label>
+</div>
+<div class="cuerpo">
+  <main class="panel tabla"><table><thead><tr><th scope="col">KPI</th><th scope="col" id="h26"></th><th scope="col" id="hm"></th><th scope="col">% crecimiento</th><th scope="col">Real 2027</th><th scope="col">% cumplimiento</th><th scope="col" style="text-align:left">Estado</th></tr></thead><tbody id="filas"></tbody></table></main>
+  <aside class="panel" id="det" aria-live="polite"></aside>
+</div>
+</div>
+<script>
+const D=/*DATOS*/null;
+const $=s=>document.getElementById(s),M=D.meses;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const nf=new Intl.NumberFormat("es-CO",{maximumFractionDigits:0}),n=v=>v==null?"–":nf.format(v);
+const d1=new Intl.NumberFormat("es-CO",{minimumFractionDigits:1,maximumFractionDigits:1});
+const pc=(v,s)=>{if(v==null)return"–";const x=Math.round(v*1000)/10||0;return(s&&x>0?"+":"")+d1.format(x)+"%"};
+const corto=v=>v>=1e6?nf2(v/1e6)+" M":v>=1e4?nf2(v/1e3)+" mil":nf.format(v),nf2=v=>new Intl.NumberFormat("es-CO",{maximumFractionDigits:1}).format(v);
+const E={"Cumple":["ok",'<path d="M2 6.5 5 9.5 10 3" fill="none" stroke="currentColor" stroke-width="2"/>'],"En riesgo":["ri",'<path d="M6 1.5 11 10.5H1Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>'],"Crítico":["cr",'<path d="M2.5 2.5l7 7m0-7l-7 7" stroke="currentColor" stroke-width="2"/>'],"Sin dato":["sd",'<path d="M2 6h8" stroke="currentColor" stroke-width="2"/>']};
+const chip=e=>`<span class="e ${E[e][0]}"><svg viewBox="0 0 12 12" aria-hidden="true">${E[e][1]}</svg>${e}</span>`;
+const em=[...new Set(D.filas.map(f=>f.emisora))],kp=[...new Set(D.filas.map(f=>f.kpi))];
+const q=new URLSearchParams(location.hash.slice(1));
+const S={e:em.includes(q.get("e"))?q.get("e"):"",k:kp.includes(q.get("k"))?q.get("k"):"",p:"",s:"",sel:null};
+
+function vista(f){ // cifras del periodo elegido
+  if(S.p==="")return{a:f.ind26,m:f.meta27,c:f.crec,r:f.real,u:f.cump,s:f.estado};
+  const i=+S.p,a=f.m26[i],m=f.mmeta[i],r=f.mreal[i];
+  return{a,m,c:a&&m?m/a-1:null,r,u:r&&m?r/m:null,s:f.mestado[i]};
+}
+function elegir(e,k,ir){S.sel=e+"|"+k;pintar();if(ir&&innerWidth<=1280)$("det").scrollIntoView({block:"start"})}
+function pintar(){
+  $("fe").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.value===S.e));
+  $("h26").textContent=S.p===""?"Indicador 2026":M[S.p]+" 2026";$("hm").textContent=S.p===""?"Meta 2027":"Meta "+M[S.p]+" 2027";
+  const fs=D.filas.filter(f=>(!S.e||f.emisora===S.e)&&(!S.k||f.kpi===S.k)&&(!S.s||vista(f).s===S.s));
+  if(!fs.some(f=>f.emisora+"|"+f.kpi===S.sel))S.sel=fs[0]?fs[0].emisora+"|"+fs[0].kpi:null;
+  let h="",g="";
+  for(const f of fs){
+    const v=vista(f),id=f.emisora+"|"+f.kpi;
+    if(!S.k&&!S.e&&f.emisora!==g){g=f.emisora;h+=`<tr class="grupo"><th colspan="7" scope="colgroup">${esc(g)}</th></tr>`}
+    h+=`<tr class="f${id===S.sel?" sel":""}" data-e="${esc(f.emisora)}" data-k="${esc(f.kpi)}"><td><button class="lk"${id===S.sel?' aria-current="true"':""}>${esc(S.k?f.emisora:f.kpi)}</button></td><td>${n(v.a)}</td><td><b>${n(v.m)}</b></td><td>${pc(v.c,1)}</td><td><b>${n(v.r)}</b></td><td>${pc(v.u)}</td><td style="text-align:left">${chip(v.s)}</td></tr>`;
+  }
+  $("filas").innerHTML=h||'<tr><td colspan="7" class="vacio" style="text-align:center">Ningún objetivo coincide con estos filtros. Cambie el estado o el KPI.</td></tr>';
+  detalle(fs.find(f=>f.emisora+"|"+f.kpi===S.sel));
+  history.replaceState(null,"","#"+new URLSearchParams({...(S.e&&{e:S.e}),...(S.k&&{k:S.k})}));
+}
+function detalle(f){
+  $("det").hidden=!f;if(!f)return;
+  const W=424,H=220,L=58,B=22,T=10,todos=[...f.m26,...f.mmeta,...f.mreal].filter(Boolean),mx=Math.max(...todos);
+  const cruda=mx/4,po=10**Math.floor(Math.log10(cruda)),paso=[1,2,2.5,5,10].map(x=>x*po).find(x=>x>=cruda),top=paso*Math.ceil(mx/paso);
+  const an=(W-L-6)/12,x=i=>L+an*(i+.5),y=v=>T+(H-T-B)*(1-v/top);
+  const lin=a=>{let p="",on=0;a.forEach((v,i)=>{if(v){p+=(on?"L":"M")+x(i).toFixed(1)+" "+y(v).toFixed(1);on=1}else on=0});return p};
+  let s="";for(let t=0;t<=top+paso/2;t+=paso)s+=`<line x1="${L}" x2="${W-6}" y1="${y(t)}" y2="${y(t)}" stroke="#e3e8ee"/><text x="${L-8}" y="${y(t)+4}" text-anchor="end">${corto(t)}</text>`;
+  M.forEach((m,i)=>{s+=`<text x="${x(i)}" y="${H-5}" text-anchor="middle">${m}</text>`;const r=f.mreal[i];
+    if(r){const b=16,Y=y(r),z=y(0),q=Math.min(4,z-Y);s+=`<path d="M${x(i)-b/2} ${z}V${Y+q}q0 ${-q} ${q} ${-q}h${b-2*q}q${q} 0 ${q} ${q}V${z}Z" fill="#1f6fd1"/>`}});
+  s+=`<path d="${lin(f.m26)}" fill="none" stroke="#8a94a3" stroke-width="2" stroke-linejoin="round"/><path d="${lin(f.mmeta)}" fill="none" stroke="#1b2a41" stroke-width="2" stroke-dasharray="6 4"/>`;
+  M.forEach((m,i)=>s+=`<rect data-i="${i}" x="${x(i)-an/2}" y="0" width="${an}" height="${H}" fill="transparent"/>`);
+  $("det").innerHTML=`<h2>${esc(f.emisora)}: ${esc(f.kpi)}</h2><p class="sub">${f.medicion==="Cierre"?"Acumulado: cuenta el cierre del último mes":"Promedio mensual"}. Fuente: ${esc(f.fuente)}</p>
+  <dl class="cifras"><div><dt>Indicador 2026</dt><dd>${n(f.ind26)}</dd></div><div><dt>Meta 2027</dt><dd>${n(f.meta27)}</dd></div><div><dt>Crecimiento</dt><dd>${pc(f.crec,1)}</dd></div>
+  <div><dt>Real a la fecha</dt><dd>${n(f.real)}</dd></div><div><dt>Meta a la fecha</dt><dd>${n(f.meta_fecha)}</dd></div><div><dt>Cumplimiento</dt><dd>${pc(f.cump)}</dd></div></dl>
+  <div class="ley"><span><svg width="12" height="12"><rect width="12" height="12" rx="3" fill="#1f6fd1"/></svg>Real 2027</span><span><svg width="20" height="4"><path d="M0 2h20" stroke="#1b2a41" stroke-width="2" stroke-dasharray="6 4"/></svg>Meta 2027</span><span><svg width="20" height="4"><path d="M0 2h20" stroke="#8a94a3" stroke-width="2"/></svg>2026</span></div>
+  <div id="graf"><svg viewBox="0 0 ${W} ${H}" font-size="11.5" fill="#4d5b70" role="img" aria-label="Real 2027, meta y 2026 por mes; los valores están en la tabla siguiente">${s}</svg><div id="tip" hidden></div></div>
+  <table><thead><tr><th scope="col">Mes</th><th scope="col">2026</th><th scope="col">Meta</th><th scope="col">Real</th><th scope="col">Cumpl.</th></tr></thead><tbody>${M.map((m,i)=>`<tr><td>${m}</td><td>${n(f.m26[i])}</td><td>${n(f.mmeta[i])}</td><td><b>${n(f.mreal[i])}</b></td><td>${f.mreal[i]?pc(f.mreal[i]/f.mmeta[i]):"–"}</td></tr>`).join("")}</tbody></table>
+  <p class="nota">Cumple desde ${pc(f.verde)}; crítico por debajo de ${pc(f.critico)}. Oct–dic de 2026 son proyecciones del archivo de objetivos, salvo que ya se hayan reemplazado.</p>`;
+  const G=$("graf"),t=$("tip");
+  G.onpointermove=ev=>{const i=ev.target.dataset?.i;if(i==null){t.hidden=true;return}const r=f.mreal[i];
+    t.innerHTML=`<b>${M[i]}</b><br>Real: ${n(r)}${r?` (${pc(r/f.mmeta[i])})`:""}<br>Meta: ${n(f.mmeta[i])}<br>2026: ${n(f.m26[i])}`;t.hidden=false;
+    const k=G.clientWidth/W;t.style.top="8px";t.style.left=Math.max(0,Math.min(x(+i)*k+(i>5?-t.offsetWidth-12:12),G.clientWidth-t.offsetWidth))+"px"};
+  G.onpointerleave=()=>t.hidden=true;
+}
+// encabezado y alertas
+const mc=D.corte==null?null:M[D.corte];
+$("corte").textContent=(mc?`Datos reales hasta ${mc} 2027`:"Aún no hay datos reales de 2027")+` · Actualizado el ${D.actualizado}`;
+if(D.repo){$("cargar").href=D.repo+"#cargar-los-datos-de-un-mes";$("cargar").hidden=false}
+const cr=D.alertas.filter(a=>a.nivel==="Crítico").length,na=D.alertas.length;
+$("ta").textContent=!mc?"Las alertas aparecerán al cargar enero":na?`${na} ${na>1?"alertas":"alerta"} en ${mc}`:`Sin alertas en ${mc}`;
+$("ts").textContent=!mc?"Escriba los datos en la hoja «Real 2027» del Excel y súbalo a GitHub.":na?`${cr} ${cr===1?"crítica":"críticas"}, ${na-cr} en riesgo`:"Todos los KPI reportados cumplen la meta del mes.";
+$("la").innerHTML=D.alertas.map(a=>`<li><button data-e="${esc(a.emisora)}" data-k="${esc(a.kpi)}">${chip(a.nivel)}<b>${esc(a.emisora)}: ${esc(a.kpi)}</b><span>${pc(a.cump)} de la meta</span><span class="sub">${a.vs26==null?"":pc(a.vs26,1)+" frente a "+mc+" 2026"}${a.seguidos>1?`; ${a.seguidos} meses seguidos bajo la meta`:""}</span></button></li>`).join("");$("la").hidden=!na;
+if(D.faltantes.length){const d=$("df");d.hidden=false;d.firstChild.textContent=D.faltantes.length+(D.faltantes.length>1?" datos":" dato")+` sin cargar en ${mc}`;d.lastChild.textContent=D.faltantes.map(x=>x.emisora+": "+x.kpi).join("; ")}
+$("la").onclick=ev=>{const b=ev.target.closest("button");if(b){S.e=b.dataset.e;S.k="";S.s="";$("fk").value="";$("fs").value="";elegir(b.dataset.e,b.dataset.k,1)}};
+// filtros
+$("fe").innerHTML=["",...em].map(e=>`<button value="${esc(e)}">${esc(e||"Todas")}</button>`).join("");
+$("fe").onclick=ev=>{if(ev.target.tagName==="BUTTON"){S.e=ev.target.value;pintar()}};
+const ops=(id,k,l)=>{$(id).innerHTML=l.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join("");$(id).value=S[k];$(id).onchange=ev=>{S[k]=ev.target.value;pintar()}};
+ops("fk","k",[["","Todos los KPI"],...kp.map(k=>[k,k])]);ops("fp","p",[["","Año (a la fecha)"],...M.map((m,i)=>[i,m+" 2027"])]);ops("fs","s",[["","Todos los estados"],...Object.keys(E).map(e=>[e,e])]);
+$("filas").onclick=ev=>{const r=ev.target.closest("tr.f");if(r){const kb=ev.target.tagName==="BUTTON";elegir(r.dataset.e,r.dataset.k,1);if(kb)$("filas").querySelector(".sel .lk")?.focus({preventScroll:true})}};
+pintar();
+</script>
+</body>
+</html>
