@@ -14,6 +14,10 @@ Radioacktiva, Tropicana, Bésame y LOS40CO: meta 2027, indicador 2026, % de crec
 | Video en sitio y app | 6.368 | 6.559 | +3,0% | – | – | ⚪ Sin dato |
 | Video YouTube | 739.503 | 671.741 | -9,2% | – | – | ⚪ Sin dato |
 | Video en redes | 17.875.149 | 16.004.893 | -10,5% | – | – | ⚪ Sin dato |
+| ↳ Facebook | 5.115.535 | 4.188.097 | -18,1% | – | – | ⚪ Sin dato |
+| ↳ Instagram | 10.275.939 | 5.190.098 | -49,5% | – | – | ⚪ Sin dato |
+| ↳ X | – | 5.408 | – | – | – | ⚪ Sin dato |
+| ↳ TikTok | 10.113.734 | 7.486.306 | -26,0% | – | – | ⚪ Sin dato |
 | Horas de escucha (TLH) | 1.063.027 | 1.064.086 | +0,1% | – | – | ⚪ Sin dato |
 | Descargas de audio | 37.219 | 37.412 | +0,5% | – | – | ⚪ Sin dato |
 | Registros | 88.871 | 92.444 | +4,0% | – | – | ⚪ Sin dato |
@@ -29,6 +33,10 @@ Radioacktiva, Tropicana, Bésame y LOS40CO: meta 2027, indicador 2026, % de crec
 | Video en sitio y app | 2.730 | 2.250 | -17,6% | – | – | ⚪ Sin dato |
 | Video YouTube | 1.767.332 | 1.751.772 | -0,9% | – | – | ⚪ Sin dato |
 | Video en redes | 74.542.487 | 74.087.452 | -0,6% | – | – | ⚪ Sin dato |
+| ↳ Facebook | 18.640.879 | 18.116.925 | -2,8% | – | – | ⚪ Sin dato |
+| ↳ Instagram | 13.939.231 | 18.298.384 | +31,3% | – | – | ⚪ Sin dato |
+| ↳ X | – | 698 | – | – | – | ⚪ Sin dato |
+| ↳ TikTok | 29.708.213 | 40.721.175 | +37,1% | – | – | ⚪ Sin dato |
 | Horas de escucha (TLH) | 4.830.975 | 4.831.307 | +0,0% | – | – | ⚪ Sin dato |
 | Descargas de audio | 3.287 | 2.847 | -13,4% | – | – | ⚪ Sin dato |
 | Registros | 150.929 | 156.903 | +4,0% | – | – | ⚪ Sin dato |
@@ -44,6 +52,10 @@ Radioacktiva, Tropicana, Bésame y LOS40CO: meta 2027, indicador 2026, % de crec
 | Video en sitio y app | 112 | 141 | +26,3% | – | – | ⚪ Sin dato |
 | Video YouTube | 741.342 | 820.811 | +10,7% | – | – | ⚪ Sin dato |
 | Video en redes | 31.282.679 | 31.199.644 | -0,3% | – | – | ⚪ Sin dato |
+| ↳ Facebook | 3.553.421 | 4.389.845 | +23,5% | – | – | ⚪ Sin dato |
+| ↳ Instagram | 11.082.617 | 5.518.776 | -50,2% | – | – | ⚪ Sin dato |
+| ↳ X | – | – | – | – | – | ⚪ Sin dato |
+| ↳ TikTok | 19.152.326 | 22.210.819 | +16,0% | – | – | ⚪ Sin dato |
 | Horas de escucha (TLH) | 5.724.125 | 5.729.417 | +0,1% | – | – | ⚪ Sin dato |
 | Descargas de audio | 707 | 594 | -15,9% | – | – | ⚪ Sin dato |
 | Registros | 22.070 | 21.265 | -3,6% | – | – | ⚪ Sin dato |
@@ -59,6 +71,10 @@ Radioacktiva, Tropicana, Bésame y LOS40CO: meta 2027, indicador 2026, % de crec
 | Video en sitio y app | 1.155 | 3.555 | +207,7% | – | – | ⚪ Sin dato |
 | Video YouTube | 2.261.425 | 2.314.142 | +2,3% | – | – | ⚪ Sin dato |
 | Video en redes | 101.060.856 | 100.085.861 | -1,0% | – | – | ⚪ Sin dato |
+| ↳ Facebook | 11.258.382 | 14.702.284 | +30,6% | – | – | ⚪ Sin dato |
+| ↳ Instagram | 27.026.890 | 10.596.168 | -60,8% | – | – | ⚪ Sin dato |
+| ↳ X | – | 4.651 | – | – | – | ⚪ Sin dato |
+| ↳ TikTok | 76.774.918 | 76.549.173 | -0,3% | – | – | ⚪ Sin dato |
 | Horas de escucha (TLH) | 484.476 | 519.088 | +7,1% | – | – | ⚪ Sin dato |
 | Descargas de audio | 6.197 | 6.140 | -0,9% | – | – | ⚪ Sin dato |
 | Registros | 357.668 | 371.941 | +4,0% | – | – | ⚪ Sin dato |
@@ -74,6 +90,8 @@ Radioacktiva, Tropicana, Bésame y LOS40CO: meta 2027, indicador 2026, % de crec
 1. Descargue `Control_Audiencias_2027.xlsx` de este repositorio.
 2. En la hoja **Real 2027**, escriba los datos del mes en las celdas amarillas. Deje en blanco lo que no tenga.
 3. Guarde con el mismo nombre. Aquí, en GitHub: **Add file → Upload files**, arrastre el Excel y pulse **Commit changes**.
+
+El **video en redes** se carga por red: Facebook, Instagram, X y TikTok. El total (fila gris) se suma solo cuando están todas las redes que tienen meta ese mes.
 
 En uno o dos minutos se actualizan el cuadro de esta página y el tablero (`index.html`).
 

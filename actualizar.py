@@ -9,6 +9,10 @@ MESES = "Ene Feb Mar Abr May Jun Jul Ago Sep Oct Nov Dic".split()
 ICONO = {"Cumple": "🟢", "En riesgo": "🟡", "Crítico": "🔴", "Sin dato": "⚪"}
 
 
+REDES = ["Video Facebook", "Video Instagram", "Video X", "Video TikTok"]  # componen «Video en redes»
+TOTAL_REDES = "Video en redes"
+
+
 def hoja_mensual(libro, nombre):
     """{(emisora, kpi): [12 valores o None]}. Falla con un mensaje claro si hay texto en un mes."""
     datos = {}
@@ -48,7 +52,7 @@ def estado(cump, verde, critico):
 def leer(ruta):
     libro = load_workbook(ruta, data_only=True)
     par = {}
-    for f in libro["Parámetros"].iter_rows(min_row=5, max_row=16, min_col=2, max_col=6, values_only=True):
+    for f in libro["Parámetros"].iter_rows(min_row=5, max_row=20, min_col=2, max_col=6, values_only=True):
         if f[0] and f[1]:
             par[f[0].strip()] = {"medicion": f[1], "verde": f[2], "critico": f[3], "fuente": f[4]}
     metas, base, real = (hoja_mensual(libro, h) for h in ("Metas 2027", "Base 2026", "Real 2027"))
@@ -56,12 +60,21 @@ def leer(ruta):
     if desconocidas:
         sys.exit(f"Error: en «Real 2027» hay emisoras o KPI que no están en «Metas 2027»: {sorted(desconocidas)}")
 
+    # El total de redes se suma aquí, y solo si están todas las redes que tienen meta ese mes
+    for emisora, kpi in metas:
+        if kpi == TOTAL_REDES:
+            r = [real.get((emisora, x), [None] * 12) for x in REDES]
+            m = [metas.get((emisora, x), [None] * 12) for x in REDES]
+            real[(emisora, kpi)] = [
+                None if any(m[j][i] and not r[j][i] for j in range(4)) else sum(x[i] or 0 for x in r) or None
+                for i in range(12)]
+
     filas = []
     for clave, meta in metas.items():
         emisora, kpi = clave
         p, b, r = par[kpi], base.get(clave, [None] * 12), real.get(clave, [None] * 12)
         cierre = p["medicion"] == "Cierre"
-        con_dato = [i for i in range(12) if r[i]]
+        con_dato = [i for i in range(12) if r[i] and meta[i]]
         a_fecha = con_dato[-1:] if cierre else con_dato
         ind26 = b[11] if cierre else promedio(b)
         meta27 = meta[11] if cierre else promedio(meta)
@@ -70,7 +83,7 @@ def leer(ruta):
         base_f = promedio([b[i] for i in a_fecha])
         cump = razon(real_f, meta_f)
         filas.append({
-            "emisora": emisora, "kpi": kpi, **p, "ind26": ind26, "meta27": meta27,
+            "emisora": emisora, "kpi": kpi, "red": kpi.replace("Video ", "") if kpi in REDES else None, **p, "ind26": ind26, "meta27": meta27,
             "crec": meta27 / ind26 - 1 if ind26 and meta27 else None,
             "real": real_f, "meta_fecha": meta_f, "base_fecha": base_f, "cump": cump,
             "estado": estado(cump, p["verde"], p["critico"]),
@@ -85,6 +98,8 @@ def alertas(filas, i):
     """Alertas del mes i: por debajo de la meta, de más a menos grave."""
     out = []
     for f in filas:
+        if f["kpi"] == TOTAL_REDES:  # ya se avisa por cada red
+            continue
         if f["mestado"][i] not in ("En riesgo", "Crítico"):
             continue
         real, meta, b = f["mreal"][i], f["mmeta"][i], f["m26"][i]
@@ -97,7 +112,8 @@ def alertas(filas, i):
 
 
 def faltantes(filas, i):
-    return [{"emisora": f["emisora"], "kpi": f["kpi"]} for f in filas if not f["mreal"][i]]
+    return [{"emisora": f["emisora"], "kpi": f["kpi"]} for f in filas
+            if not f["mreal"][i] and f["mmeta"][i] and f["kpi"] != TOTAL_REDES]
 
 
 def n(v):
@@ -113,7 +129,7 @@ def cuadro_readme(filas, corte):
     for e in dict.fromkeys(f["emisora"] for f in filas):
         t += [f"### {e}", "", "| KPI | Indicador 2026 | Meta 2027 | % crec. | Real 2027 | % cumpl. | Estado |",
               "|---|--:|--:|--:|--:|--:|---|"]
-        t += [f"| {f['kpi']} | {n(f['ind26'])} | {n(f['meta27'])} | {pct(f['crec'], True)} | {n(f['real'])} | "
+        t += [f"| {'↳ ' + f['red'] if f['red'] else f['kpi']} | {n(f['ind26'])} | {n(f['meta27'])} | {pct(f['crec'], True)} | {n(f['real'])} | "
               f"{pct(f['cump'])} | {ICONO[f['estado']]} {f['estado']} |" for f in filas if f["emisora"] == e] + [""]
     return "\n".join(t)
 
