@@ -20,6 +20,8 @@ concurrency:
 jobs:
   tablero:
     runs-on: ubuntu-latest
+    outputs:
+      web: ${{ steps.web.outputs.activa }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -48,13 +50,30 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           AVISAR_A: ${{ vars.AVISAR_A }}
         run: python avisar.py --recordatorio
-      # Página web: solo si se crea la variable PUBLICAR_WEB = si (ver README)
-      - name: Preparar página web
-        if: vars.PUBLICAR_WEB == 'si'
-        run: mkdir _web && cp index.html _web/
+      # La web se publica cuando Settings > Pages > Source está en "GitHub Actions"
+      - name: Comprobar si la web está activada
+        id: web
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tipo=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type 2>/dev/null || true)
+          if [ "$tipo" = "workflow" ]; then
+            mkdir _web && cp index.html _web/ && echo "activa=si" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Web sin publicar: active Settings > Pages > Source: GitHub Actions y vuelva a ejecutar."
+          fi
       - uses: actions/upload-pages-artifact@v3
-        if: vars.PUBLICAR_WEB == 'si'
+        if: steps.web.outputs.activa == 'si'
         with:
           path: _web
+
+  web:
+    needs: tablero
+    if: needs.tablero.outputs.web == 'si'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pub.outputs.page_url }}
+    steps:
       - uses: actions/deploy-pages@v4
-        if: vars.PUBLICAR_WEB == 'si'
+        id: pub

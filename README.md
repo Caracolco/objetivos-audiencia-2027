@@ -85,8 +85,10 @@ En uno o dos minutos se actualizan el cuadro de esta página y el tablero (`inde
 
 ## Ver el tablero interactivo
 
-- Descargue `index.html` y ábralo en el navegador; funciona sin conexión.
-- O publíquelo como página web: Settings → Pages → Source: **GitHub Actions**, y cree la variable `PUBLICAR_WEB` con valor `si`. **La página suele ser pública aunque el repositorio sea privado:** cualquiera con el enlace vería las metas.
+1. Settings → Pages → Source: **GitHub Actions**.
+2. Actions → **Actualizar tablero** → **Run workflow**.
+
+El enlace queda en Settings → Pages y se actualiza solo con cada carga. **La página es pública:** cualquiera con el enlace ve las metas y los resultados. Para verlo sin publicarlo, descargue `index.html` y ábralo en el navegador.
 
 ## Cómo se calcula
 
