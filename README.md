@@ -13,7 +13,7 @@ Radioacktiva, Tropicana, Bésame y LOS40CO: meta 2027, indicador 2026, % de crec
 | Páginas vistas | 2.571.585 | 2.645.694 | +2,9% | – | – | ⚪ Sin dato |
 | Video en sitio y app | 6.123 | 6.559 | +7,1% | – | – | ⚪ Sin dato |
 | Video YouTube | 653.293 | 671.741 | +2,8% | – | – | ⚪ Sin dato |
-| Video en redes | 17.875.149 | 16.004.893 | -10,5% | – | – | ⚪ Sin dato |
+| Video en redes | 25.505.207 | 16.004.893 | -37,2% | – | – | ⚪ Sin dato |
 | ↳ Facebook | 5.115.535 | 4.188.097 | -18,1% | – | – | ⚪ Sin dato |
 | ↳ Instagram | 10.275.939 | 5.190.098 | -49,5% | – | – | ⚪ Sin dato |
 | ↳ X | – | 5.408 | – | – | – | ⚪ Sin dato |
@@ -32,7 +32,7 @@ Radioacktiva, Tropicana, Bésame y LOS40CO: meta 2027, indicador 2026, % de crec
 | Páginas vistas | 2.529.000 | 2.633.902 | +4,1% | – | – | ⚪ Sin dato |
 | Video en sitio y app | 2.692 | 2.250 | -16,4% | – | – | ⚪ Sin dato |
 | Video YouTube | 1.830.593 | 1.751.772 | -4,3% | – | – | ⚪ Sin dato |
-| Video en redes | 74.542.487 | 74.087.452 | -0,6% | – | – | ⚪ Sin dato |
+| Video en redes | 62.288.323 | 74.087.452 | +18,9% | – | – | ⚪ Sin dato |
 | ↳ Facebook | 18.640.879 | 18.116.925 | -2,8% | – | – | ⚪ Sin dato |
 | ↳ Instagram | 13.939.231 | 18.298.384 | +31,3% | – | – | ⚪ Sin dato |
 | ↳ X | – | 698 | – | – | – | ⚪ Sin dato |
@@ -51,7 +51,7 @@ Radioacktiva, Tropicana, Bésame y LOS40CO: meta 2027, indicador 2026, % de crec
 | Páginas vistas | 2.556.517 | 2.522.910 | -1,3% | – | – | ⚪ Sin dato |
 | Video en sitio y app | 116 | 141 | +22,2% | – | – | ⚪ Sin dato |
 | Video YouTube | 723.080 | 820.811 | +13,5% | – | – | ⚪ Sin dato |
-| Video en redes | 31.282.679 | 31.199.644 | -0,3% | – | – | ⚪ Sin dato |
+| Video en redes | 33.788.363 | 31.199.644 | -7,7% | – | – | ⚪ Sin dato |
 | ↳ Facebook | 3.553.421 | 4.389.845 | +23,5% | – | – | ⚪ Sin dato |
 | ↳ Instagram | 11.082.617 | 5.518.776 | -50,2% | – | – | ⚪ Sin dato |
 | ↳ X | – | – | – | – | – | ⚪ Sin dato |
@@ -70,7 +70,7 @@ Radioacktiva, Tropicana, Bésame y LOS40CO: meta 2027, indicador 2026, % de crec
 | Páginas vistas | 1.772.066 | 1.951.621 | +10,1% | – | – | ⚪ Sin dato |
 | Video en sitio y app | 840 | 3.555 | +323,2% | – | – | ⚪ Sin dato |
 | Video YouTube | 2.157.287 | 2.314.142 | +7,3% | – | – | ⚪ Sin dato |
-| Video en redes | 101.060.856 | 100.085.861 | -1,0% | – | – | ⚪ Sin dato |
+| Video en redes | 115.060.190 | 100.085.861 | -13,0% | – | – | ⚪ Sin dato |
 | ↳ Facebook | 11.258.382 | 14.702.284 | +30,6% | – | – | ⚪ Sin dato |
 | ↳ Instagram | 27.026.890 | 10.596.168 | -60,8% | – | – | ⚪ Sin dato |
 | ↳ X | – | 4.651 | – | – | – | ⚪ Sin dato |
@@ -112,4 +112,4 @@ El enlace queda en Settings → Pages y se actualiza solo con cada carga. **La p
 
 - **Promedio mes:** se compara el promedio de los meses reportados con el promedio de la meta de esos mismos meses.
 - **Cierre** (Registros y Seguidores): son acumulados; cuenta el último mes reportado frente a la meta de ese mes.
-- Indicador 2026: octubre y noviembre traen el cierre de KPIS UME en los KPI de sitio, YouTube, horas de escucha y (solo octubre) descargas. Las celdas grises de «Base 2026» siguen siendo proyecciones. Al reemplazarlas en la hoja «Base 2026», el % de crecimiento se recalcula.
+- Indicador 2026: octubre y noviembre traen el cierre de KPIS UME en los KPI de sitio, YouTube, horas de escucha y (solo octubre) descargas. El video en redes viene de KPIS UME (enero a noviembre) y su total es la suma de las redes. Las celdas grises de «Base 2026» siguen siendo proyecciones. Al reemplazarlas en la hoja «Base 2026», el % de crecimiento se recalcula.

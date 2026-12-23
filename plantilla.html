@@ -202,7 +202,7 @@ function cuadro(){
   const cu=(S.e?[S.e]:EM).map(e=>{const fs=D.filas.filter(f=>f.emisora===e&&(!S.s||vista(f).s===S.s));return fs.length?(S.e?"":`<tr class="g"><td colspan="7" style="--k:${luz(e)}"><i></i>${esc(e)}</td></tr>`)+fs.map(f=>{const v=vista(f);return`<tr${f.red?' class="r"':""}><td><button data-ir="${esc(f.emisora)}|${esc(f.kpi)}">${esc(f.red||f.kpi)}</button></td><td>${n(v.a)}</td><td><b>${v.m?n(v.m):"sin meta"}</b></td><td>${pc(v.c,1)}</td><td><b>${n(v.r)}</b></td><td>${pc(v.u)}</td><td>${v.m||S.p===""?chip(v.s):"–"}</td></tr>`}).join(""):""}).join("");
   $("hoja").innerHTML=`<h2>Cuadro de control${S.e?" de "+esc(S.e):""}</h2><div class="fl"><label>Estado<select id="fs">${op([["","Todos"],...Object.keys(E).map(e=>[e,e])],S.s)}</select></label>${cargar()}</div>
   <div class="tb"><table><thead><tr><th scope="col">KPI</th><th scope="col">${P?P+"2026":"Indicador 2026"}</th><th scope="col">Meta ${P}2027</th><th scope="col">% crecimiento</th><th scope="col">Real ${P}2027</th><th scope="col">% cumplimiento</th><th scope="col">Estado</th></tr></thead><tbody>${cu||'<tr><td colspan="7">Ningún objetivo tiene ese estado en el periodo elegido.</td></tr>'}</tbody></table></div>
-  <p class="nota">Los KPI de promedio comparan los meses reportados con la meta de esos mismos meses; Registros y Seguidores cuentan el último mes. En 2026, octubre y noviembre son el cierre de KPIS UME en los KPI de sitio, YouTube, horas de escucha y (solo octubre) descargas; diciembre y los demás KPI siguen como proyección en el último trimestre. El 2026 por red viene de KPIS UME (enero a noviembre) y no suma el total, que viene del archivo de objetivos.</p>`;
+  <p class="nota">Los KPI de promedio comparan los meses reportados con la meta de esos mismos meses; Registros y Seguidores cuentan el último mes. En 2026, octubre y noviembre son el cierre de KPIS UME en los KPI de sitio, YouTube, horas de escucha y (solo octubre) descargas; diciembre y los demás KPI siguen como proyección en el último trimestre. El 2026 de video en redes viene de KPIS UME (enero a noviembre, sin X) y su total es la suma de las redes.</p>`;
   $("fs").onchange=ev=>{S.s=ev.target.value;cuadro();$("fs").focus()};
 }
 // Alertas del mes filtrado; sin filtro, las del último mes cargado
@@ -230,31 +230,34 @@ function pausa(){$("pausa").innerHTML=mueve?'<svg viewBox="0 0 14 14" fill="curr
 /* ───────── Escena WebGL2: la altura siempre es el dato; el movimiento es luz que sube hasta él ───────── */
 let ultimas=null,espera=0,sucio=0;const toca=()=>{sucio=performance.now()+1500};
 const gl=$("esc").getContext("webgl2",{alpha:true,premultipliedAlpha:true,antialias:true,powerPreference:"high-performance"});
-const N=4,A=()=>new Float32Array(48),cur={h:A(),g:A(),r:A(),c:new Float32Array(12),a:new Float32Array(4),z:new Float32Array(4),yaw:.5,pit:.5,alt:1,dis:34,dx:0,dy:0,f:0},obj={h:A(),g:A(),r:A(),c:new Float32Array(12),a:new Float32Array(4),z:new Float32Array(4),pit:.3,yaw:0};
+const N=4,A=()=>new Float32Array(48),cur={h:A(),g:A(),r:A(),c:new Float32Array(12),a:new Float32Array(4),z:new Float32Array(4),fi:new Float32Array(4).fill(1),in:new Float32Array(4),yaw:.5,pit:.5,alt:1,dis:34,dx:0,dy:0,f:0},obj={h:A(),g:A(),r:A(),c:new Float32Array(12),a:new Float32Array(4),z:new Float32Array(4),fi:new Float32Array(4).fill(1),in:new Float32Array(4),pit:.3,yaw:0};
 const rgb=h=>[1,3,5].map(i=>Math.pow(parseInt(h.slice(i,i+2),16)/255,1.35)),ALTO=7;
 function escena(L){
   ultimas=L;const mx=Math.max(...L.flatMap(l=>[...l.f.m26,...l.f.mmeta,...l.f.mreal]).map(v=>v||0),1);
   for(let l=0;l<N;l++){const x=L[l];obj.a[l]=x?1:0;obj.z[l]=L.length===1?0:(l-1.5)*2.5;if(!x)continue;
     for(let i=0;i<12;i++){const j=l*12+i,e=ALTO/mx;obj.h[j]=(x.f.m26[i]||0)*e;obj.g[j]=(x.f.mmeta[i]||0)*e;obj.r[j]=(x.f.mreal[i]||0)*e}
-    obj.c.set(rgb(x.c),l*3)}
+    // meses sin dato 2026 al final, o sin meta al inicio: la curva se corta, no cae a cero
+    let u=11,v=0;while(u>0&&!x.f.m26[u])u--;while(v<11&&!x.f.mmeta[v])v++;
+    for(let i=u+1;i<12;i++)obj.h[l*12+i]=obj.h[l*12+u];for(let i=0;i<v;i++)obj.g[l*12+i]=obj.g[l*12+v];
+    obj.fi[l]=u/11;obj.in[l]=v/11;obj.c.set(rgb(x.c),l*3)}
   obj.pit=L.length===1?.17:.36;obj.yaw=L.length===1?-.16:-.42;
   $("etis").innerHTML=L.length>1?L.map(l=>`<div class="eti" style="color:${l.c}">${esc(l.t)}</div>`).join(""):"";toca();
 }
 let P={},malla={};
 if(gl){
   const comun=`#version 300 es
-precision highp float;uniform mat4 VP;uniform float t,sc,px,foc;uniform float H[48],G[48],R[48];uniform vec3 C[4];uniform float A[4],Z[4];uniform vec2 V;
+precision highp float;uniform mat4 VP;uniform float t,sc,px,foc;uniform float H[48],G[48],R[48];uniform vec3 C[4];uniform float A[4],Z[4],Fi[4],In[4];uniform vec2 V;
 float en(int s,int l,float u){float x=clamp(u,0.,1.)*11.;int i=int(min(floor(x),10.));float f=smoothstep(0.,1.,x-float(i));int j=l*12+i;
  return s==0?mix(H[j],H[j+1],f):mix(G[j],G[j+1],f);}
 float X(float u){return (u-.5)*13.;}
 `;
   const fp=`#version 300 es
 precision highp float;in vec4 k;out vec4 o;void main(){float d=length(gl_PointCoord-.5)*2.;float a=smoothstep(1.,0.,d);o=vec4(k.rgb*k.a*a*a,0.);}`;
-  const prog=(v,f)=>{const p=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(x));gl.attachShader(p,x)}gl.bindAttribLocation(p,0,"a");gl.linkProgram(p);const u={};for(const n of["VP","foc","t","sc","px","H","G","R","C","A","Z","V"])u[n]=gl.getUniformLocation(p,n);return{p,u}};
+  const prog=(v,f)=>{const p=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(x));gl.attachShader(p,x)}gl.bindAttribLocation(p,0,"a");gl.linkProgram(p);const u={};for(const n of["VP","foc","t","sc","px","H","G","R","C","A","Z","V","Fi","In"])u[n]=gl.getUniformLocation(p,n);return{p,u}};
   // cortina: partículas que ascienden y terminan justo en el valor de 2026
   P.cort=prog(comun+`in vec4 a;out vec4 k;void main(){int l=int(a.w);float s=fract(a.z*7.31),v=fract(a.y+t*(.035+.07*s));float h=en(0,l,a.x),b=exp(-pow((a.x-sc)*15.,2.));
  float w=(a.z-.5)*(.16+.5*(1.-v));vec3 p=vec3(X(a.x)+sin(t*.7+a.z*40.)*.03,h*v,Z[l]+w);gl_Position=VP*vec4(p,1.);
- float cr=pow(v,5.);k=vec4(mix(C[l],vec3(1.),cr*.35+b*.35),(.10+.5*cr+b*.55)*mix(1.,.38+1.3*b,foc)*A[l]*step(.02,h)*smoothstep(0.,.06,v));gl_PointSize=px*(1.6+2.4*s+cr*2.+b*2.)*22./gl_Position.w;}`,fp);
+ float cr=pow(v,5.);k=vec4(mix(C[l],vec3(1.),cr*.35+b*.35),(.10+.5*cr+b*.55)*mix(1.,.38+1.3*b,foc)*A[l]*(1.-smoothstep(Fi[l],Fi[l]+.01,a.x))*step(.02,h)*smoothstep(0.,.06,v));gl_PointSize=px*(1.6+2.4*s+cr*2.+b*2.)*22./gl_Position.w;}`,fp);
   // suelo: ondas de radio que se expanden sin parar
   P.suelo=prog(comun+`in vec4 a;out vec4 k;void main(){vec2 q=a.xy;float d=length(q*vec2(1.,1.15));float w=sin(d*2.1-t*1.7),c=pow(max(w,0.),6.);vec3 col=vec3(0.);float sa=0.;for(int l=0;l<4;l++){float f=A[l]*exp(-abs(q.y-Z[l])*.55);col+=C[l]*f;sa+=f;}col/=max(sa,.001);
  gl_Position=VP*vec4(q.x,-.12+.13*w*exp(-d*.07),q.y,1.);k=vec4(col,(.16+1.5*c)*exp(-d*.10));gl_PointSize=px*(1.9+3.4*c)*22./gl_Position.w;}`,fp);
@@ -262,7 +265,7 @@ precision highp float;in vec4 k;out vec4 o;void main(){float d=length(gl_PointCo
   // cintas: contorno 2026 (tipo 0) y meta 2027 (tipo 1)
   P.cinta=prog(comun+`in vec4 a;out vec4 k;out vec3 q;void main(){int l=int(a.z),s=int(a.w);float u=a.x,e=.002;float y=en(s,l,u);
  vec4 p=VP*vec4(X(u),y,Z[l],1.),p2=VP*vec4(X(u+e),en(s,l,u+e),Z[l],1.);vec2 d=normalize((p2.xy/p2.w-p.xy/p.w)*V+vec2(1e-6,0.));vec2 nn=vec2(-d.y,d.x);float g=s==0?9.:13.;
- p.xy+=nn*a.y*g*px/V*2.*p.w;gl_Position=p;q=vec3(a.y,u,float(s));k=vec4(s==0?C[l]:mix(vec3(1.),C[l],.12),A[l]*(s==0?.8:1.)*smoothstep(.0,.05,y));}`,
+ p.xy+=nn*a.y*g*px/V*2.*p.w;gl_Position=p;q=vec3(a.y,u,float(s));k=vec4(s==0?C[l]:mix(vec3(1.),C[l],.12),A[l]*(s==0?.8*(1.-smoothstep(Fi[l],Fi[l]+.01,u)):smoothstep(In[l]-.01,In[l],u))*smoothstep(.0,.05,y));}`,
 `#version 300 es
 precision highp float;uniform float t,sc;in vec4 k;in vec3 q;out vec4 o;void main(){float d=abs(q.x);float n=smoothstep(.16,.06,d),h=exp(-d*d*9.)*.35;float b=exp(-pow((q.y-sc)*18.,2.));float a;
  if(q.z<.5)a=n*.9+h;else{float ds=smoothstep(.0,.08,fract(q.y*44.)-.32);float pu=pow(fract(q.y*1.-t*.16),14.);a=n*ds+h*(.45+pu*3.)+n*pu*1.2;}
@@ -290,7 +293,7 @@ function cuadroGL(ah){
   if(mueve){T+=dt;if(S.p===""&&ah>espera&&ah>prox&&S.v==="tablero"){if(prox){S.m=(S.m+1)%12;mes()}prox=ah+2200}}else if(ah>sucio)return;
   if(crudo>.045&&crudo<1&&++lentos>40&&calidad>.5){calidad-=.25;lentos=0} // equipos lentos: menos resolución
   const k=mueve?1-Math.exp(-dt*3.4):1;
-  for(const x of["h","g","r","c","a","z"])for(let i=0;i<cur[x].length;i++)cur[x][i]+=(obj[x][i]-cur[x][i])*k;
+  for(const x of["h","g","r","c","a","z","fi","in"])for(let i=0;i<cur[x].length;i++)cur[x][i]+=(obj[x][i]-cur[x][i])*k;
   sc+=(S.m-sc)*(mueve?1-Math.exp(-dt*6):1);$("aguja").style.left=(sc+.5)/12*100+"%";
   if(!gl)return;
   const cv=$("esc"),W=cv.clientWidth,Hh=cv.clientHeight,dpr=Math.min(devicePixelRatio||1,2)*calidad;
@@ -307,7 +310,7 @@ function cuadroGL(ah){
   const mx=(iz-de-(varias?mov?56:30:0))/W-(x0+x1)/2,my=-(y0+y1)/2,kc=cur.ok?k:1;cur.ok=1;cur.dx+=(mx-cur.dx)*kc;cur.dy+=(my-cur.dy)*kc;cur.f+=((S.p===""?0:1)-cur.f)*k;const dx=cur.dx,dy=cur.dy;
   const pr=new Float32Array([Hh/W/tf,0,0,0,0,1/tf,0,0,-dx,-dy,-(le+ne)/(le-ne),-1,0,0,-2*le*ne/(le-ne),0]),VP=mul(pr,ver);
   gl.viewport(0,0,cv.width,cv.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);
-  const usa=x=>{const{p,u}=P[x];gl.useProgram(p);gl.uniformMatrix4fv(u.VP,false,VP);gl.uniform1f(u.t,T);gl.uniform1f(u.foc,cur.f);gl.uniform1f(u.sc,sc/11);gl.uniform1f(u.px,dpr*Math.max(.62,Math.min(1.1,Hh/900)));gl.uniform1fv(u.H,cur.h);gl.uniform1fv(u.G,cur.g);gl.uniform1fv(u.R,cur.r);gl.uniform3fv(u.C,cur.c);gl.uniform1fv(u.A,cur.a);gl.uniform1fv(u.Z,cur.z);gl.uniform2f(u.V,cv.width,cv.height)};
+  const usa=x=>{const{p,u}=P[x];gl.useProgram(p);gl.uniformMatrix4fv(u.VP,false,VP);gl.uniform1f(u.t,T);gl.uniform1f(u.foc,cur.f);gl.uniform1f(u.sc,sc/11);gl.uniform1f(u.px,dpr*Math.max(.62,Math.min(1.1,Hh/900)));gl.uniform1fv(u.H,cur.h);gl.uniform1fv(u.G,cur.g);gl.uniform1fv(u.R,cur.r);gl.uniform3fv(u.C,cur.c);gl.uniform1fv(u.A,cur.a);gl.uniform1fv(u.Z,cur.z);gl.uniform1fv(u.Fi,cur.fi);gl.uniform1fv(u.In,cur.in);gl.uniform2f(u.V,cv.width,cv.height)};
   const dib=(m,g)=>{gl.bindVertexArray(m.v);gl.drawArrays(g,0,m.n)};
   usa("polvo");dib(malla.polvo,gl.POINTS);usa("suelo");dib(malla.suelo,gl.POINTS);usa("cort");dib(malla.cort,gl.POINTS);usa("real");dib(malla.real,gl.TRIANGLES);usa("cinta");malla.cinta.forEach(m=>dib(m,gl.TRIANGLE_STRIP));
   const et=[...$("etis").children],top=cv.getBoundingClientRect().top,ps=et.map((e,l)=>{const v=[6.75,Math.max(cur.h[l*12+11],cur.g[l*12+11],.1),cur.z[l],1],q=[0,1,3].map(i=>VP[i]*v[0]+VP[4+i]*v[1]+VP[8+i]*v[2]+VP[12+i]);

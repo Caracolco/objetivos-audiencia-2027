@@ -68,6 +68,10 @@ def leer(ruta):
             real[(emisora, kpi)] = [
                 None if any(m[j][i] and not r[j][i] for j in range(4)) else sum(x[i] or 0 for x in r) or None
                 for i in range(12)]
+            # 2026: suma de las redes; X no tiene histórico, las otras tres son obligatorias
+            b = [base.get((emisora, x), [None] * 12) for x in REDES]
+            base[(emisora, kpi)] = [
+                None if any(not b[j][i] for j in (0, 1, 3)) else sum(x[i] or 0 for x in b) for i in range(12)]
 
     filas = []
     for clave, meta in metas.items():
